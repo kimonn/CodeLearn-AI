@@ -1,0 +1,41 @@
+CodeLearn AI - Setup Guide
+==========================
+
+PREREQUISITES
+-------------
+Before installing, make sure you have:
+1. Windows 7 or higher
+2. Node.js (https://nodejs.org/) - Download and install the LTS version
+3. Internet connection for downloading dependencies
+
+INSTALLATION STEPS
+------------------
+1. Extract the application files to a folder (e.g., C:\coding-tutorial-app)
+2. Double-click on "run-app.bat" to start the setup assistant
+3. Select option 1 to install the application
+4. Wait for installation to complete (may take 2-5 minutes)
+
+RUNNING THE APPLICATION
+-----------------------
+1. Double-click on "run-app.bat" 
+2. Select option 2 to run the development server
+3. Open your web browser and go to http://localhost:3000
+4. The application should load in your browser
+
+USING THE APPLICATION
+---------------------
+1. On the home page, click on any programming language to start learning
+2. Use the sidebar to navigate between topics
+3. Try code examples in the interactive editor
+4. Use the AI Assistant for help with your code
+5. Access "Common Statements & Functions" for quick reference
+
+TROUBLESHOOTING
+---------------
+If the application doesn't start:
+1. Make sure Node.js is properly installed
+2. Check your antivirus software isn't blocking the application
+3. Try running the batch file as administrator
+4. Ensure port 3000 is not being used by another application
+
+For technical support, contact your instructor or check the README.md file for more details.
